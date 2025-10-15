@@ -1,0 +1,41 @@
+# 三维光子晶体MPB仿真代码依赖包
+# =====================================
+
+# 核心科学计算包
+numpy>=1.20.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+
+# MPB Python接口 (需要先安装MPB二进制文件)
+# 注意: meep包含了MPB的Python绑定，需要系统先安装MPB
+# Ubuntu/Debian: sudo apt-get install mpb-dev python3-meep
+# macOS: brew install mpb meep
+# Windows: 建议使用WSL或Docker
+meep>=1.20.0
+
+# 动画制作 (可选)
+pillow>=8.0.0
+
+# 图像处理增强 (可选)
+imageio>=2.9.0
+
+# 数据处理 (可选)
+pandas>=1.3.0
+
+# 进度条显示 (可选)
+tqdm>=4.60.0
+
+# 颜色映射增强 (可选)
+seaborn>=0.11.0
+
+# 3D可视化 (可选)
+mayavi>=4.7.0
+
+# 并行计算 (可选)
+joblib>=1.0.0
+
+# 配置文件处理 (可选)
+pyyaml>=5.4.0
+
+# 单位转换 (可选)
+pint>=0.17.0
